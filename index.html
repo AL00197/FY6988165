@@ -101,7 +101,7 @@ The electrical grid is a long-distance link from a power source to houses that i
 
 <hr>
 <h3 id="Introduction">Introduction</h3>
-<p id="Introduction" class="ex1">The instant someone flips a switch or plugs in a charger you notice its getting electricity from somewhere.
+<p id="Introduction_InText" class="ex1">The instant someone flips a switch or plugs in a charger you notice its getting electricity from somewhere.
   This electricity is used in many applications in your life, from planes,cars, lighting, computers and way much more.
   How much of daily life stops working when power goes out? When power goes out many lives would be affected, People who work and travel would be affected, they both use electricity as a way of convenience to work as it can be easier with computers and traveling with the use of street lights increasing driver visibility during midnight.
   This is all from electrical grids providing electricity by transferring electricity to one place to another via cables (Wikipedia, 2026).
@@ -111,7 +111,7 @@ The electrical grid is a long-distance link from a power source to houses that i
 
 <hr>
 <h3 id="Analysis-and-discussion">Analysis and discussion</h3>
-<p id="Analysis-and-discussion" class="ex1">This is a great way to distribute electricity, However a large amount of power is required to be generated given that it is from a renewable source. 
+<p id="Analysis_InText" class="ex1">This is a great way to distribute electricity, However a large amount of power is required to be generated given that it is from a renewable source. 
   Currently the most reliable source is wind and solar energy as it is cheap to generate energy, these have down sides as they require the sun to be at full shine and wind to be blowing (IEA, 2026).
   The solution for the future are large energy batteries that stores extra energy that the generators produce, and used when needed (IEA, 2026; World Economic Forum, 2026).
   Lithium batteries, Perovskite-silicon tandem solar cells, Thermal energy storage (heat batteries), Abundant materials batteries (World Economic Forum, 2026).</p>
@@ -192,9 +192,11 @@ The electrical grid is a long-distance link from a power source to houses that i
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction");
+    const Introduction_TextCount = displayWordCount("Introduction_InText");
+    const Analysis_TextCount = displayWordCount("Analysis_InText");
     const AnalysisCount = displayWordCount("Analysis-and-discussion");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + AnalysisCount + Introduction_TextCount + Analysis_TextCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
