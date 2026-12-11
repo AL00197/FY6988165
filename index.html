@@ -272,8 +272,9 @@
     const AnalysisCount = displayWordCount("Analysis-and-discussion");
     const Discussion_One = displayWordCount("Discussion_One");
     const Discussion_OneText = displayWordCount("Discussion_OneText");
+    const EnergyStorageCount = displayWordCount("EnergyStorage");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount + Introduction_TextCount + Analysis_TextCount + Discussion_One + Discussion_OneText;
+    const totalWordCount = IntroductionCount + AnalysisCount + Introduction_TextCount + Analysis_TextCount + Discussion_One + Discussion_OneText + EnergyStorage;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
