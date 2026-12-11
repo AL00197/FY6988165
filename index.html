@@ -117,6 +117,19 @@ The electrical grid is a long-distance link from a power source to houses that i
   Lithium batteries, Perovskite-silicon tandem solar cells, Thermal energy storage (heat batteries), Abundant materials batteries (World Economic Forum, 2026).</p>
 
 <hr>
+<h3 id="Discussion_One">The Electrical Grid Mechanics and Transmissions
+<p id="Discussion_OneText" class="ex1">How do step up and step down transformers work together to minimise I^2R resistive heating losses over long transmission lines? 
+  When power is produced the electricity is inputted to the step up transformer, increasing the voltage, allowing more voltage to be carried for the same amount of current. 
+  It then goes through a step-down transformer, bringing the voltage down to a safer value usually about 230V and 50Hz to be distributed to every house. The formula I^2R calculates the energy lost by heat. 
+  Since electrical power is conserved, raising the voltage forces the current to drop proportionally as resistive heat loss in power lines scales with the square of the current, even a modest drop in current saves massive amounts of energy.
+  The difference between low voltage transmission networks and high voltage distribution networks are. Low voltage distribution networks are used for street lights, plug sockets, vehicle charging and more.
+  Low voltage systems are used for general everyday life and is present in every city through cables underground. 
+  High Voltage systems are used to transmit power to high demanded sites such as manufacturing factories, rail and transportation infrastructure which requires authorised specialists to maintain this system to prevent hazards.
+  Grid frequency 50-60hz is the number of cycles that the alternating current of a power grid completes in a second.
+  When the electricity supply and the demand fall out of balance, the operator either ramps up or down the rotation of the generator which slows down the energy depending whether there is a high or low demand. 
+  If an imbalance happens faster than the operator can react the automated system as a last resort blacks out a certain area while keeping power provided to other regions temporarily.</p>
+
+<hr>
 <h3 id="References">References</h3>
 <p class="ex1">iea.org/reports/electricity-2026, https://www.weforum.org/media/emerging-energy-technologies-clean-secure-future, https://en.wikipedia.org/wiki/Electrical_grid</p>
 </main>
@@ -195,8 +208,10 @@ The electrical grid is a long-distance link from a power source to houses that i
     const Introduction_TextCount = displayWordCount("Introduction_InText");
     const Analysis_TextCount = displayWordCount("Analysis_InText");
     const AnalysisCount = displayWordCount("Analysis-and-discussion");
+    const Discussion_One = displayWordCount("Discussion_One");
+    const Discussion_OneText = displayWordCount("Discussion_OneText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount + Introduction_TextCount + Analysis_TextCount;
+    const totalWordCount = IntroductionCount + AnalysisCount + Introduction_TextCount + Analysis_TextCount + Discussion_One + DiscutionOne_Text;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
